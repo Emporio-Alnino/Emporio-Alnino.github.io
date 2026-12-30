@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://emporio-alnino.github.io/sitemap.xml

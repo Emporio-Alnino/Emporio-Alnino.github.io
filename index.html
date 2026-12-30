@@ -1,211 +1,24 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  
-  
-  <title>Hexo</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta property="og:type" content="website">
-<meta property="og:title" content="Hexo">
-<meta property="og:url" content="http://example.com/index.html">
-<meta property="og:site_name" content="Hexo">
-<meta property="og:locale" content="en_US">
-<meta property="article:author" content="John Doe">
-<meta name="twitter:card" content="summary">
-  
-    <link rel="alternate" href="/atom.xml" title="Hexo" type="application/atom+xml">
-  
-  
-    <link rel="shortcut icon" href="/favicon.png">
-  
-  
-  
-<link rel="stylesheet" href="/css/style.css">
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/svg+xml" href="/pine.svg"><meta name="robots" content="index,follow"><link rel="canonical" href="https://emporio-alnino.github.io/"><meta name="description" content=""><title>主页 · Hexo</title><script>try{if(localStorage.getItem("pine-color-scheme")==="dark")document.documentElement.dataset.pineTheme="dark"}catch{}</script><link rel="stylesheet" href="/css/pine.css?rev=20261229-3">
 
-  
+<link rel="alternate" type="application/rss+xml" title="Hexo" href="/index.xml">
+</head>
+<body style="--pine-hero-url: url('/pine-hero.svg')">
+  <header><button class="mobile" type="button" aria-label="菜单" aria-controls="pine-directory" aria-expanded="false">☰</button><a class="brand" href="/"><span class="mark"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M32 7c-3 8-15 13-20 24-7 15 5 26 20 26s27-11 20-26C47 20 35 15 32 7Z" fill="currentColor" opacity=".14"/><path d="M32 7c-3 8-15 13-20 24-7 15 5 26 20 26s27-11 20-26C47 20 35 15 32 7Z" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><path d="M25 20l7 5 7-5M16 30l8 6 8-6 8 6 8-6M15 41l9 6 8-6 8 6 9-6M24 51l8 5 8-5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Hexo</a><nav class="topnav"><a class="active" aria-current="page" href="/">主页</a><a class="" href="/blog/">博客</a><a class="" href="/tags/">标签</a><a class="" href="/projects/">项目</a><a class="" href="/archive/">归档</a><a class="" href="/links/">友链</a><a class="" href="/about/">关于</a></nav><button class="pine-header-search" type="button" aria-label="搜索" title="搜索" aria-controls="pine-directory" aria-expanded="false" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg></button><a class="themebadge" href="https://github.com/dreamay/hexo-theme-pine" rel="noopener noreferrer">Pine Theme</a><button class="pine-color-toggle" type="button" aria-label="深色模式" aria-pressed="false" title="切换到深色模式" hidden><svg class="pine-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A8.6 8.6 0 0 1 10.65 3.1 8.6 8.6 0 1 0 20.9 13.35Z"/></svg><svg class="pine-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93 6.34 6.34m11.32 11.32 1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button></header>
+
+  <div class="layout landing">
     
-<link rel="stylesheet" href="/fancybox/jquery.fancybox.min.css">
+    <aside class="sidebar" id="pine-directory"><div class="directory-head"><div class="bookname">博客目录</div><button id="toggle-groups" class="toggle-groups" aria-label="展开或折叠全部分类">全部展开</button></div><div class="bookmeta">1 篇笔记 · 按主题组织</div><label class="search">⌕ <input id="filter" type="search" placeholder="搜索标题、正文和代码" aria-label="搜索标题、正文和代码" data-index-url="/pine-search.json"></label><section class="pine-search-results" hidden aria-label="搜索结果"><p class="pine-search-status" role="status"></p><ul class="pine-search-list"></ul></section><a class="" href="/blog/">⌂ 博客首页</a><a class="tag-directory-link " href="/tags/"># 文章标签 <span>0</span></a><details class="group" ><summary>未分类<span>1</span></summary><a class="postlink " href="/blog/hello-world/" title="ndc&#39;s first blog">ndc&#39;s first blog</a></details></aside>
 
-  
-  
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
-
-<meta name="generator" content="Hexo 8.1.2"></head>
-
-<body>
-  <div id="container">
-    <div id="wrap">
-      <header id="header">
-  <div id="banner"></div>
-  <div id="header-outer" class="outer">
-    <div id="header-title" class="inner">
-      <h1 id="logo-wrap">
-        <a href="/" id="logo">Hexo</a>
-      </h1>
-      
-    </div>
-    <div id="header-inner" class="inner">
-      <nav id="main-nav">
-        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
-        
-          <a class="main-nav-link" href="/">Home</a>
-        
-          <a class="main-nav-link" href="/archives">Archives</a>
-        
-      </nav>
-      <nav id="sub-nav">
-        
-        
-          <a class="nav-icon" href="/atom.xml" title="RSS Feed"><span class="fa fa-rss"></span></a>
-        
-        <a class="nav-icon nav-search-btn" title="Search"><span class="fa fa-search"></span></a>
-      </nav>
-      <div id="search-form-wrap">
-        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="Search"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="http://example.com"></form>
-      </div>
-    </div>
-  </div>
-</header>
-
-      <div class="outer">
-        <section id="main">
-  
-    <article id="post-hello-world" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/2026/12/30/hello-world/" class="article-date">
-  <time class="dt-published" datetime="2026-12-30T14:05:13.730Z" itemprop="datePublished">2026-12-30</time>
-</a>
-    
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="p-name article-title" href="/2026/12/30/hello-world/">ndc&#39;s first blog</a>
-    </h1>
-  
-
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <p>Welcome to <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a target="_blank" rel="noopener" href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a target="_blank" rel="noopener" href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a target="_blank" rel="noopener" href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
-        
-          <p class="article-more-link">
-            <a href="/2026/12/30/hello-world/#more">Read More</a>
-          </p>
-        
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="http://example.com/2026/12/30/hello-world/" data-id="cuidYsjgyWftflM2TIMOBd-g4" data-title="ndc&#39;s first blog" class="article-share-link"><span class="fa fa-share">Share</span></a>
-      
-      
-      
-    </footer>
+    <main class="main"><article class="doc"><div class="crumb"><a href="/blog/">博客</a><span> / </span>主页</div><h1 class="title">主页</h1><div class="meta"></div><div class="text"><section class="hero"><div><span class="eyebrow">Hexo</span><br><span class="handle"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M32 7c-3 8-15 13-20 24-7 15 5 26 20 26s27-11 20-26C47 20 35 15 32 7Z" fill="currentColor" opacity=".14"/><path d="M32 7c-3 8-15 13-20 24-7 15 5 26 20 26s27-11 20-26C47 20 35 15 32 7Z" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><path d="M25 20l7 5 7-5M16 30l8 6 8-6 8 6 8-6M15 41l9 6 8-6 8 6 9-6M24 51l8 5 8-5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Hexo · 记录技术与生活</span><h1>记录技术，也记录生活。</h1><p>记录、整理与分享。</p><div class="herobuttons"><a class="primary" href="/blog/">浏览全部文章 →</a><a href="/projects/">查看项目</a></div><div class="stats"><span><b>1</b> 篇文章</span><span><b>1</b> 个分类</span></div></div></section><div class="sectionhead"><h2>技术专题</h2><a href="/blog/">全部分类 →</a></div><div class="topics"><a class="tile" href="/blog/#topic-%E6%9C%AA%E5%88%86%E7%B1%BB"><span class="tag">技术专题</span><b>未分类</b><small>1 篇笔记</small></a></div><div class="sectionhead"><h2>最近更新</h2><a href="/archive/">文章归档 →</a></div><div class="recent-grid"><a class="feature-card pine-article-card" href="/blog/hello-world/"><b>ndc&#39;s first blog</b><small>未分类 · 2026-12-30</small><p>Welcome to Hexo! This is your very first post. Check documentation for more info. If you get any pr…</p><span class="arrow">阅读全文 →</span></a></div><footer class="sitefooter sitefooter-with-pv pine-footer-full"><span class="footer-identity"><span class="footer-mark"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M32 7c-3 8-15 13-20 24-7 15 5 26 20 26s27-11 20-26C47 20 35 15 32 7Z" fill="currentColor" opacity=".14"/><path d="M32 7c-3 8-15 13-20 24-7 15 5 26 20 26s27-11 20-26C47 20 35 15 32 7Z" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><path d="M25 20l7 5 7-5M16 30l8 6 8-6 8 6 8-6M15 41l9 6 8-6 8 6 9-6M24 51l8 5 8-5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Hexo</span></span><span class="pine-footer-right"><a class="pine-rss" href="/index.xml" type="application/rss+xml"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg> <span>RSS</span></a> <span class="pine-footer-credit">Powered by <a href="https://hexo.io/" rel="noopener noreferrer">Hexo</a> · <a href="https://github.com/dreamay/hexo-theme-pine" rel="noopener noreferrer">Theme Pine</a></span></span></footer></div></article></main>
+    <aside class="toc" id="pine-toc"><h3>本文目录</h3></aside>
   </div>
   
-</article>
-
-
-
+  <button class="pine-back-to-top" type="button" aria-label="回到顶部" title="回到顶部" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6M5 4h14"/></svg>
+  </button>
   
-
-
-</section>
-        
-          <aside id="sidebar">
-  
-    
-
-  
-    
-
-  
-    
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Archives</h3>
-    <div class="widget">
-      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/12/">December 2026</a></li></ul>
-    </div>
-  </div>
-
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">Recent Posts</h3>
-    <div class="widget">
-      <ul>
-        
-          <li>
-            <a href="/2026/12/30/hello-world/">ndc&#39;s first blog</a>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-
-  
-</aside>
-        
-      </div>
-      <footer id="footer">
-  
-  <div class="outer">
-    <div id="footer-info" class="inner">
-      
-      &copy; 2026 John Doe<br>
-      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
-    </div>
-  </div>
-</footer>
-
-    </div>
-    <nav id="mobile-nav">
-  
-    <a href="/" class="mobile-nav-link">Home</a>
-  
-    <a href="/archives" class="mobile-nav-link">Archives</a>
-  
-</nav>
-    
-
-
-<script src="/js/jquery-3.6.4.min.js"></script>
-
-
-
-  
-<script src="/fancybox/jquery.fancybox.min.js"></script>
-
-
-
-
-<script src="/js/script.js"></script>
-
-
-
-
-
-  </div>
+  <script src="/js/pine.js" data-pine-strings="{&#34;copy_code&#34;:&#34;复制代码&#34;,&#34;copied&#34;:&#34;已复制&#34;,&#34;copy_manual&#34;:&#34;请手动选择复制&#34;,&#34;collapse_all&#34;:&#34;全部折叠&#34;,&#34;expand_all&#34;:&#34;全部展开&#34;,&#34;collapse_directory&#34;:&#34;收起目录&#34;,&#34;expand_directory&#34;:&#34;展开目录&#34;,&#34;link_copied&#34;:&#34;链接已复制&#34;,&#34;copy_address&#34;:&#34;请复制地址栏链接&#34;,&#34;share&#34;:&#34;分享文章&#34;,&#34;copy_link&#34;:&#34;复制链接&#34;,&#34;unavailable&#34;:&#34;暂不可用&#34;,&#34;diagram_source&#34;:&#34;查看图表源码&#34;,&#34;search_loading&#34;:&#34;正在加载全文搜索…&#34;,&#34;search_results&#34;:&#34;搜索结果&#34;,&#34;search_empty&#34;:&#34;未找到相关文章。&#34;,&#34;search_fallback&#34;:&#34;全文搜索暂不可用，已显示标题匹配结果。&#34;,&#34;switch_to_dark&#34;:&#34;切换到深色模式&#34;,&#34;switch_to_light&#34;:&#34;切换到浅色模式&#34;,&#34;open_menu&#34;:&#34;菜单&#34;,&#34;close&#34;:&#34;关闭&#34;,&#34;search_title&#34;:&#34;搜索&#34;,&#34;toc&#34;:&#34;本文目录&#34;,&#34;counting&#34;:&#34;统计中…&#34;,&#34;view_image&#34;:&#34;查看原图&#34;,&#34;directory&#34;:&#34;博客目录&#34;}" defer></script>
 </body>
 </html>
